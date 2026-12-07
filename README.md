@@ -2,11 +2,11 @@
 
 The project website: **https://ocarina-pc-native-build.github.io/**
 
-**Current release: v1.1.9 · November 30, 2026**
+**Current release: v1.1.10 · December 7, 2026**
 
 [Download / Releases](https://github.com/ocarina-pc-native-build/ocarina-pc-native-build.github.io/releases/latest) · [Discord](https://discord.gg/vDPAcc6JnY)
 
-The website includes the forest background, feature cards, update section and community links. The current launcher and downloadable installer are v1.1.9: memory and responsiveness improvements, ocarina selection and optional unlimited amiibo scans.
+The website includes the forest background, feature cards, update section and community links. The current launcher and downloadable installer are v1.1.10: memory and responsiveness improvements, ocarina selection and optional unlimited amiibo scans.
 
 ## Updating
 
@@ -14,7 +14,7 @@ Restart the launcher and click **Update**, then install over your existing insta
 
 ## Latest update
 
-Targeting, foliage and mods fixes: all four lock-on arrows show again, leaves fade smoothly between their views above 30 FPS, and mods that replace streamed .bwav sounds play. Shader caches stay.
+Stability fixes: a start fix for AMD graphics cards, safer handling of reused game threads and of graphics data lists, and the sages' last words are no longer cut off with a fast Text speed. Shader caches stay.
 
 ## Licenses
 
