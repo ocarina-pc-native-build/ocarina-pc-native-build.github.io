@@ -2,11 +2,11 @@
 
 The project website: **https://ocarina-pc-native-build.github.io/**
 
-**Current release: v1.1.10 · December 7, 2026**
+**Current release: v1.1.11 · December 27, 2026**
 
 [Download / Releases](https://github.com/ocarina-pc-native-build/ocarina-pc-native-build.github.io/releases/latest) · [Discord](https://discord.gg/vDPAcc6JnY)
 
-The website includes the forest background, feature cards, update section and community links. The current launcher and downloadable installer are v1.1.10: memory and responsiveness improvements, ocarina selection and optional unlimited amiibo scans.
+The website includes the forest background, feature cards, update section and community links. The current launcher and downloadable installer are v1.1.11: gyro aiming and Windows keyboard fixes.
 
 ## Updating
 
@@ -14,7 +14,14 @@ Restart the launcher and click **Update**, then install over your existing insta
 
 ## Latest update
 
-Stability fixes: a start fix for AMD graphics cards, safer handling of reused game threads and of graphics data lists, and the sages' last words are no longer cut off with a fast Text speed. Shader caches stay.
+**Ocarina Reborn v1.1.11 - Input fixes**
+
+- **Gyro aiming** - Fixed diagonal drift that could build up over time with custom motion sensitivity or inverted motion controls.
+- **Windows keyboard** - Suppressed unwanted system beeps when tapping Alt or using Alt with a letter. Alt+Space still opens the window menu.
+
+Restart the launcher, select **Update** and let it update the game once. Saves and settings stay.
+
+No gameplay or regression tests were run for this release. Please report issues in **#post-your-logs-here** with your controller model, motion settings and a fresh Debug Package.
 
 ## Licenses
 
