@@ -20,3 +20,8 @@ The view-distance memory locations were identified by **hotoni's Graphics-Menu m
 NVIDIA DLSS uses NVIDIA's separate license and setup. AMD runtime license files remain with their components. Media and trademarks retain their respective rights.
 
 Ocarina Reborn is an independently maintained, unofficial community project and is not affiliated with Nintendo.
+
+## 1.1.12
+Adapted from ProjectReLink contributors under the upstream GPL terms:
+- https://github.com/pixl27/ProjectReLink/commit/d8ac899727b53699fc3a686f051ec895cf0b0d3a
+- https://github.com/pixl27/ProjectReLink/commit/6522f22aff59a933339404b77c321ff93d752c86
